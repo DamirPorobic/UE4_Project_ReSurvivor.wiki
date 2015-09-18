@@ -1,5 +1,10 @@
-Welcome to the Project_ReSurvivor wiki!
+### Welcome to the Project_ReSurvivor (Resident Evil - Resurvivor) wiki!
 
-![](http://www.oldiesrising.com/images_testsv3/Sony%20Playstation/Resident%20Evil%20Survivor/Resident%20Evil%20Survivor10.jpg)
+This is a fan remake of Capcom's Resident Evil - Survivor. 
+
+![](http://i57.tinypic.com/dr9s7a.jpg)
+
+
+
 
 
